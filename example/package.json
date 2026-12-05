@@ -21,9 +21,9 @@
     "react-native-nitro-modules": "^0.37.2"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.16",
-    "@babel/preset-env": "^7.29.14",
-    "@babel/runtime": "^7.29.16",
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/runtime": "^7.29.17",
     "@types/react": "^19.2.18",
     "babel-preset-expo": "~57.0.17",
     "react-native-builder-bob": "^0.44.1",
