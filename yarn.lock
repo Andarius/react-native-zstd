@@ -9504,7 +9504,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lefthook@npm:^2.3.1":
+"lefthook@npm:^2.3.2":
   version: 2.3.2
   resolution: "lefthook@npm:2.3.2"
   dependencies:
@@ -11403,7 +11403,7 @@ __metadata:
     eslint-plugin-ft-flow: "npm:^3.0.11"
     eslint-plugin-prettier: "npm:^5.5.7"
     jest: "npm:^30.5.2"
-    lefthook: "npm:^2.3.1"
+    lefthook: "npm:^2.3.2"
     nitrogen: "npm:^0.37.2"
     prettier: "npm:^3.10.2"
     react: "npm:19.2.8"
