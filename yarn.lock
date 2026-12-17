@@ -9492,98 +9492,98 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lefthook-android-arm64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-android-arm64@npm:2.3.2"
+"lefthook-android-arm64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-android-arm64@npm:2.3.3"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"lefthook-darwin-arm64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-darwin-arm64@npm:2.3.2"
+"lefthook-darwin-arm64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-darwin-arm64@npm:2.3.3"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"lefthook-darwin-x64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-darwin-x64@npm:2.3.2"
+"lefthook-darwin-x64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-darwin-x64@npm:2.3.3"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"lefthook-freebsd-arm64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-freebsd-arm64@npm:2.3.2"
+"lefthook-freebsd-arm64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-freebsd-arm64@npm:2.3.3"
   conditions: os=freebsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"lefthook-freebsd-x64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-freebsd-x64@npm:2.3.2"
+"lefthook-freebsd-x64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-freebsd-x64@npm:2.3.3"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"lefthook-linux-arm64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-linux-arm64@npm:2.3.2"
+"lefthook-linux-arm64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-linux-arm64@npm:2.3.3"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"lefthook-linux-x64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-linux-x64@npm:2.3.2"
+"lefthook-linux-x64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-linux-x64@npm:2.3.3"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"lefthook-openbsd-arm64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-openbsd-arm64@npm:2.3.2"
+"lefthook-openbsd-arm64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-openbsd-arm64@npm:2.3.3"
   conditions: os=openbsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"lefthook-openbsd-x64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-openbsd-x64@npm:2.3.2"
+"lefthook-openbsd-x64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-openbsd-x64@npm:2.3.3"
   conditions: os=openbsd & cpu=x64
   languageName: node
   linkType: hard
 
-"lefthook-windows-arm64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-windows-arm64@npm:2.3.2"
+"lefthook-windows-arm64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-windows-arm64@npm:2.3.3"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"lefthook-windows-x64@npm:2.3.2":
-  version: 2.3.2
-  resolution: "lefthook-windows-x64@npm:2.3.2"
+"lefthook-windows-x64@npm:2.3.3":
+  version: 2.3.3
+  resolution: "lefthook-windows-x64@npm:2.3.3"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"lefthook@npm:^2.3.2":
-  version: 2.3.2
-  resolution: "lefthook@npm:2.3.2"
+"lefthook@npm:^2.3.3":
+  version: 2.3.3
+  resolution: "lefthook@npm:2.3.3"
   dependencies:
-    lefthook-android-arm64: "npm:2.3.2"
-    lefthook-darwin-arm64: "npm:2.3.2"
-    lefthook-darwin-x64: "npm:2.3.2"
-    lefthook-freebsd-arm64: "npm:2.3.2"
-    lefthook-freebsd-x64: "npm:2.3.2"
-    lefthook-linux-arm64: "npm:2.3.2"
-    lefthook-linux-x64: "npm:2.3.2"
-    lefthook-openbsd-arm64: "npm:2.3.2"
-    lefthook-openbsd-x64: "npm:2.3.2"
-    lefthook-windows-arm64: "npm:2.3.2"
-    lefthook-windows-x64: "npm:2.3.2"
+    lefthook-android-arm64: "npm:2.3.3"
+    lefthook-darwin-arm64: "npm:2.3.3"
+    lefthook-darwin-x64: "npm:2.3.3"
+    lefthook-freebsd-arm64: "npm:2.3.3"
+    lefthook-freebsd-x64: "npm:2.3.3"
+    lefthook-linux-arm64: "npm:2.3.3"
+    lefthook-linux-x64: "npm:2.3.3"
+    lefthook-openbsd-arm64: "npm:2.3.3"
+    lefthook-openbsd-x64: "npm:2.3.3"
+    lefthook-windows-arm64: "npm:2.3.3"
+    lefthook-windows-x64: "npm:2.3.3"
   dependenciesMeta:
     lefthook-android-arm64:
       optional: true
@@ -9609,7 +9609,7 @@ __metadata:
       optional: true
   bin:
     lefthook: bin/index.js
-  checksum: 10c0/3f603bb57c509dece76059edbde40cbd2b0be047aac29df979092e23e7406ea7121dc571cef0c364e819a28e9aea7b49a86b3963919474bf61af310fb7e7f479
+  checksum: 10c0/eadbd146b44d3fb892e31ab095f6805e9e173a2bcf3d71500773a775184f30e366e98d768e9a65a0e18c398ab5e5b52be09b310c68574040d7ffc181e427d43e
   languageName: node
   linkType: hard
 
@@ -11225,12 +11225,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:^3.10.2":
-  version: 3.10.2
-  resolution: "prettier@npm:3.10.2"
+"prettier@npm:^3.10.3":
+  version: 3.10.3
+  resolution: "prettier@npm:3.10.3"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/827f6f739cf44e9fda5ac2da2cb7da16687c236d92faefa6a4b7d655a6785b5f9d73b319567c4ef8c4626778a8b6a773f2324731b8f1391db83fdb808034b1dc
+  checksum: 10c0/28437b5b3df06d93413e9e058a831896d1489eb685007ce88305a859127ec756ca59d7a50869b4165b01b7f0d18c334d24976848c2f1a63259b2b94db83fa471
   languageName: node
   linkType: hard
 
@@ -11468,9 +11468,9 @@ __metadata:
     eslint-plugin-ft-flow: "npm:^3.0.11"
     eslint-plugin-prettier: "npm:^5.5.7"
     jest: "npm:^30.5.2"
-    lefthook: "npm:^2.3.2"
+    lefthook: "npm:^2.3.3"
     nitrogen: "npm:^0.37.2"
-    prettier: "npm:^3.10.2"
+    prettier: "npm:^3.10.3"
     react: "npm:19.2.8"
     react-native: "npm:0.86.3"
     react-native-builder-bob: "npm:^0.44.1"
