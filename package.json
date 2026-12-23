@@ -82,7 +82,7 @@
     "@types/jest": "^30.0.0",
     "@types/react": "^19.2.18",
     "commitlint": "^21.3.0",
-    "conventional-changelog-angular": "^9.4.1",
+    "conventional-changelog-angular": "^9.4.3",
     "del-cli": "^7.0.0",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.2.0",
