@@ -98,16 +98,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/core@npm:^7.29.20":
-  version: 7.29.20
-  resolution: "@babel/core@npm:7.29.20"
+"@babel/core@npm:^7.29.21":
+  version: 7.29.21
+  resolution: "@babel/core@npm:7.29.21"
   dependencies:
     "@babel/code-frame": "npm:^7.29.20"
-    "@babel/generator": "npm:^7.29.20"
+    "@babel/generator": "npm:^7.29.21"
     "@babel/helper-compilation-targets": "npm:^7.29.17"
     "@babel/helper-module-transforms": "npm:^7.29.20"
     "@babel/helpers": "npm:^7.29.20"
-    "@babel/parser": "npm:^7.29.20"
+    "@babel/parser": "npm:^7.29.21"
     "@babel/template": "npm:^7.29.17"
     "@babel/traverse": "npm:^7.29.20"
     "@babel/types": "npm:^7.29.20"
@@ -117,7 +117,7 @@ __metadata:
     gensync: "npm:^1.0.0-beta.2"
     json5: "npm:^2.2.3"
     semver: "npm:^6.3.1"
-  checksum: 10c0/0bf7075b0bc2e44089f1108ef7648fea732c3056bde2638252998e978f686a0a440b3f78ba8cd3c62df94777acf8809533510099df5af9614b9de3b1660cb47c
+  checksum: 10c0/dbf3840f1e1ad1235c6a1df032b759a98518e67928fa8b7323e10455e9f2f6eab9fe1e440ab637f4180a6be8cb5a9f573522ddcadb1d6defba1c7eaa0b6412e4
   languageName: node
   linkType: hard
 
@@ -171,6 +171,19 @@ __metadata:
     "@jridgewell/trace-mapping": "npm:^0.3.28"
     jsesc: "npm:^3.0.2"
   checksum: 10c0/6ca0c32f8c2f54d9f9569ca97b3ce49f7131508a1cd57f908a78cf2c2212f7317f155a23b0323cedb6125eeeb1f59d7925b4ddff45a65f99f5bd267956d71e09
+  languageName: node
+  linkType: hard
+
+"@babel/generator@npm:^7.29.21":
+  version: 7.29.21
+  resolution: "@babel/generator@npm:7.29.21"
+  dependencies:
+    "@babel/parser": "npm:^7.29.21"
+    "@babel/types": "npm:^7.29.20"
+    "@jridgewell/gen-mapping": "npm:^0.3.12"
+    "@jridgewell/trace-mapping": "npm:^0.3.28"
+    jsesc: "npm:^3.0.2"
+  checksum: 10c0/243dbd5f3cb2fa00bdf3997279195c42dd8277b7a6e92d0e57ee6fe0d4bbd7f9ef0a402d96d5ab8adb672bcf1c08c445f9139f44e47c7ae9a35f5f53877cc82d
   languageName: node
   linkType: hard
 
@@ -643,6 +656,17 @@ __metadata:
   bin:
     parser: bin/babel-parser.js
   checksum: 10c0/b5674dab62d492f9abc8dc39d077f51178642f6f90cbdbbec6069a99759d1f75936f5a6c5372bbf23a9dec6e84e3372a9e307c2233965d51ee0a5ed195e32131
+  languageName: node
+  linkType: hard
+
+"@babel/parser@npm:^7.29.21":
+  version: 7.29.21
+  resolution: "@babel/parser@npm:7.29.21"
+  dependencies:
+    "@babel/types": "npm:^7.29.20"
+  bin:
+    parser: bin/babel-parser.js
+  checksum: 10c0/df0320da3b89850ea673f8305e07170008431eda8f2b537de4020a1c925d3a55ef727884ffa85657e657f218c00711bbee3b2f47c0f3050160dac1878d2cff94
   languageName: node
   linkType: hard
 
@@ -2996,10 +3020,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@conventional-changelog/template@npm:^1.4.1":
-  version: 1.4.1
-  resolution: "@conventional-changelog/template@npm:1.4.1"
-  checksum: 10c0/bb788a211075c0ab1d0e7b56ab0e90719a831947d26d8009728453917e54080533c6e4b97f79275e6980e54e22503accefa0fc1993d246361ef3f2afdee4b4fd
+"@conventional-changelog/template@npm:^1.4.2":
+  version: 1.4.2
+  resolution: "@conventional-changelog/template@npm:1.4.2"
+  checksum: 10c0/4411d80ee84bc64d6327fa67c9747c1b1dc6151bbb2af3eca632e5b0e1710b30b8782ac62842a61b37dba049b1986b165b3304c9370278c7332769845d8f29d4
   languageName: node
   linkType: hard
 
@@ -6342,12 +6366,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"conventional-changelog-angular@npm:^9.4.1":
-  version: 9.4.1
-  resolution: "conventional-changelog-angular@npm:9.4.1"
+"conventional-changelog-angular@npm:^9.4.3":
+  version: 9.4.3
+  resolution: "conventional-changelog-angular@npm:9.4.3"
   dependencies:
-    "@conventional-changelog/template": "npm:^1.4.1"
-  checksum: 10c0/79927f8e6f62bdb04b3c9da681334680395de3839bfdff9a5e3e167badff8839c2632bd507426e076d4c548dfc9c37fc6ee7af14309573194b0d0b3a872556ec
+    "@conventional-changelog/template": "npm:^1.4.2"
+  checksum: 10c0/67a91c46a59c3246018d06ddf778037391bca7ca95dd8686ce017dc65b5a176c10d3917c58d29ff64ede39adca92599bba1c071b485f6545e2a782765d2761a9
   languageName: node
   linkType: hard
 
@@ -11526,7 +11550,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "react-native-zstd-example@workspace:example"
   dependencies:
-    "@babel/core": "npm:^7.29.20"
+    "@babel/core": "npm:^7.29.21"
     "@babel/preset-env": "npm:^7.29.20"
     "@babel/runtime": "npm:^7.29.20"
     "@types/react": "npm:^19.2.18"
@@ -11559,7 +11583,7 @@ __metadata:
     "@types/jest": "npm:^30.0.0"
     "@types/react": "npm:^19.2.18"
     commitlint: "npm:^21.3.0"
-    conventional-changelog-angular: "npm:^9.4.1"
+    conventional-changelog-angular: "npm:^9.4.3"
     del-cli: "npm:^7.0.0"
     eslint: "npm:^9.39.5"
     eslint-config-prettier: "npm:^10.2.0"
