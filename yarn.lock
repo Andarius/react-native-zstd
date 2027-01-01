@@ -11712,7 +11712,7 @@ __metadata:
     react-native-monorepo-config: "npm:^0.4.0"
     react-native-nitro-modules: "npm:^0.37.2"
     react-refresh: "npm:^0.18.0"
-    zstdify: "npm:^1.4.0"
+    zstdify: "npm:^1.4.1"
   languageName: unknown
   linkType: soft
 
@@ -13799,9 +13799,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zstdify@npm:^1.4.0":
-  version: 1.4.0
-  resolution: "zstdify@npm:1.4.0"
-  checksum: 10c0/116183d49ae99d87b3406bc25e2836ad86bf162820dabdfc5d7f1c2cc0196102d3f5802bff6dfa0c272dec1cedb5f3c61ba5d17d29f938f9ca9e076f755e524c
+"zstdify@npm:^1.4.1":
+  version: 1.4.1
+  resolution: "zstdify@npm:1.4.1"
+  checksum: 10c0/1a01dd820bc03faee467c5a80e9e4f79cae1c8d5566380114f9495a37c3b2fe59f6f6bebe10dd734208cdc5613986bd353c22c7c6ba9f7ad49ba3c2e0937d240
   languageName: node
   linkType: hard
